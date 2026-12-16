@@ -3,6 +3,20 @@
 All notable changes to `com.tapp.go.liveactivities`. Follows [Semantic Versioning](https://semver.org). Every Tapp package is
 released at one version, and needs Tapp Core (`com.tapp.go`) at that same version.
 
+## [2.4.0] — 2026-12-16
+
+Resolves iOS `tapp-ios` v2.7.0, Android `com.tappgo` 2.5.1, contract revision 16.
+
+### Improved
+
+- **A Live Activity draws its images as soon as they are downloaded, is centred in the expanded Dynamic Island, and
+  shows its minimal design when iOS 27 narrows the island.**
+- **A tap on a Live Activity is recorded once, even before `Tapp.Configure`.**
+- **The SDK keeps Tapp up to date with Live Activity push tokens, ended Live Activities and their campaigns, and the
+  player's Live Activities setting.**
+- **After `Tapp.Logout` or a change of user id, the previous player's Live Activity content stays cleared.**
+- **Live Activity templates take less space in your App Group.**
+
 ## [2.3.1] — 2026-11-17
 
 Resolves iOS `tappgo/tapp-ios` **2.5.1** and Android `com.tappgo` **2.3.1**, as pinned by Tapp Core. No change to this
