@@ -3,6 +3,10 @@
 All notable changes to `com.tapp.go.liveactivities`. Follows [Semantic Versioning](https://semver.org). Every Tapp package is
 released at one version, and needs Tapp Core (`com.tapp.go`) at that same version.
 
+## [2.5.0] — 2026-12-23
+
+Resolves iOS `tapp-ios` v2.8.0, Android `com.tappgo` 2.6.0, contract revision 17.
+
 ## [2.4.0] — 2026-12-16
 
 Resolves iOS `tapp-ios` v2.7.0, Android `com.tappgo` 2.5.1, contract revision 16.
